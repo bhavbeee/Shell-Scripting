@@ -1,0 +1,7 @@
+2026-02-18 09:00:01 , ip=192.168.1.100 , user=root , status=Failed password , port =22
+2026-02-18 09:00:02| ip=192.168.1.100| user=admin| status=Failed password| port =22
+[CORRUPT-DATA] garbage
+2026-02-18 09:01:00 , ip=10.0.0.5 , user=dev_team , status=Failed password , port =8080
+2026-02-18 09:01:01| ip=10.0.0.5| user=admin| status=Failed password| port =8080
+2026-02-18 10:02:00 , ip=172.16.0.20 , user=alice , status=Failed password , port =443
+2026-02-18 10:02:02 , ip=172.16.0.20 , user=alice , status=Success , port=443
